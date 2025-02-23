@@ -1,8 +1,8 @@
-# Architectural Design Document
-
 Michael Nix, Emily Palmer, Sarah Singhirunnusorn, Samuel Garcia 
 
 University of Alabama - Huntsville | CS 499 - 2/21/2025
+
+---
 
 # Introduction
 
