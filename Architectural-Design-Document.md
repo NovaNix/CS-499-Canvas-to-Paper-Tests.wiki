@@ -174,12 +174,12 @@ Below are some of the initial designs of the GUI, providing a visual representat
 
 - **4.2.2 Adding a Quiz Bank**
     
-    ![UI_add_quiz_bank.png](attachment:6aea5e01-1d07-4fc5-ad54-c0bda042e3a0:UI_add_quiz_bank.png)
+    ![Image](https://github.com/user-attachments/assets/369238be-e901-4baf-8cef-1d7551d0bc41)
     
 
 - **4.2.3 Import and Export File Management**
     
-    ![UI_file_manager.png](attachment:4b99f8ab-7139-4784-97fa-73dfb4d89b0c:UI_file_manager.png)
+    ![Image](https://github.com/user-attachments/assets/3db92fe9-4f0c-4f74-9a84-cbcb007621a6)
     
 ---
 # Use Case
