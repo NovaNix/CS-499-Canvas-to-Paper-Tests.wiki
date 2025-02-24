@@ -30,7 +30,7 @@ Our product is an assessment creation application that allows users to create, m
     - Expanded question type support and enhanced question tracking capabilities.
     - Improved user interface and experience, with collaborative features for multi-user use.
     
-
+---
 # **System Architecture**
 
 ## 2.1 Architectural Approach
@@ -98,7 +98,7 @@ The system is built to scale efficiently, handling increased user demands and gr
     - Efficient Word Document Generation: Streamlines formatting and content structuring to ensure fast, properly formatted document exports without unnecessary processing overhead.
     - Resource Management: Implements memory optimization and caching strategies to improve overall system responsiveness.
 
-
+---
 # Data Design
 
 ## 3.1 Introduction
@@ -156,7 +156,7 @@ The Word Module is responsible for generating, formatting, and exporting assessm
     - `QuestionWriter` - Writes the questions to the Word file.
     - `AnswerWriter` - Writes the answers to the Word file.
 
-
+---
 # **GUI Design**
 
 ## 4.1 GUI Description
@@ -181,7 +181,7 @@ Below are some of the initial designs of the GUI, providing a visual representat
     
     ![UI_file_manager.png](attachment:4b99f8ab-7139-4784-97fa-73dfb4d89b0c:UI_file_manager.png)
     
-
+---
 # Use Case
 
 ## 5.1 Overview
@@ -230,7 +230,7 @@ As the application was conceptualized, the analysis of use cases provided insigh
     - Microsoft Word - The Word Module relies on Microsoft Word for exporting assessments in .docx format.
     - Canvas Integration - The QTI import/export feature is designed for Canvas LMS and may not be fully compatible with other learning management systems (LMS).
 
-
+---
 # Error Handling and Testing Strategy
 
 ## 6.1 Error Handling
@@ -268,7 +268,7 @@ The testing strategy ensures that the application functions correctly, efficient
     - Conducted with end users to ensure the interface is intuitive, functional, and meets their requirements.
     - Collect feedback to improve usability and performance.
 
-
+---
 # Software Framework
 
 ## 7.1 Software Tools
