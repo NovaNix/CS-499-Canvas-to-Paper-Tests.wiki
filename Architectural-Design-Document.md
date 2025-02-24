@@ -298,6 +298,16 @@ The following system environment and dependencies are required for the applicati
 
 - Operation System: Windows 10 or later
 - Software Dependencies:
+    - Zip4J
+    - JAXB
+    - Apache POI
+    - JAnsi
+    - Logback Classic
+    - Jackson Core
+    - Jackson Annotations
+    - Jackson Databind
+    - JUnit
+
 
 ## 7.3 Deployment and Maintenance Strategy
 
