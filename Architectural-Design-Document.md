@@ -2,7 +2,7 @@ Michael Nix, Emily Palmer, Sarah Singhirunnusorn, Samuel Garcia
 
 University of Alabama - Huntsville | CS 499 - 2/21/2025
 
----
+
 
 # Introduction
 
@@ -30,8 +30,6 @@ Our product is an assessment creation application that allows users to create, m
     - Expanded question type support and enhanced question tracking capabilities.
     - Improved user interface and experience, with collaborative features for multi-user use.
     
-
-
 
 # **System Architecture**
 
@@ -101,7 +99,6 @@ The system is built to scale efficiently, handling increased user demands and gr
     - Resource Management: Implements memory optimization and caching strategies to improve overall system responsiveness.
 
 
-
 # Data Design
 
 ## 3.1 Introduction
@@ -140,13 +137,13 @@ The QTI Module is responsible for parsing, processing, importing, and exporting 
 
 1. QTI Import Module – Extracts and processes quiz data from QTI files, ensuring structured integration with the application.
 2. QTI Export Module – Converts internal project data into QTI file format for seamless export and interoperability with Canvas.
-- **3.4.1 QTI Import Module Classes**
+- **3.4.1 QTI Import Submodule Classes**
     - `QTIReader` - An object responsible for reading QTI files and extracting the information contained inside.
     - `QTIImportManager` - This class manages the unzipping of the QTI files and stores the extracted files in a temporary directory.
     - `QTIContents` - A container for the contents extracted from a QTI file
     - `QTIManifestFileParser` - Parses the manifest file.
     - `QTIManifestFileParser` - Extracts the files paths of the quiz assessment and quiz info from the parsed manifest file.
-- **3.4.2 QTI Export Module Classes**
+- **3.4.2 QTI Export Submodule Classes**
     - `QTIWriter` - An object responsible for writing Projects to QTI files.
 
 ## 3.5 Word Module
@@ -160,11 +157,143 @@ The Word Module is responsible for generating, formatting, and exporting assessm
     - `AnswerWriter` - Writes the answers to the Word file.
 
 
-
 # **GUI Design**
 
-hi
+## 4.1 GUI Description
 
+The Graphical User Interface (GUI) is designed to provide an intuitive, efficient, and user-friendly experience for managing assessments. Our goal is to develop an interface that is clear, accessible, and responsive, allowing users to easily create, modify, and organize quizzes and question banks.
 
+## 4.2 GUI Designs
+
+Below are some of the initial designs of the GUI, providing a visual representation of the intended layout and functionality. These designs are subject to change as development progresses and user feedback is incorporated.
+
+- **4.2.1 Main Dashboard**
+    
+    ![UI_main_dasboard.png](attachment:eb395b19-3692-4d54-b2ea-9c123263eae4:UI_main_dasboard.png)
+    
+
+- **4.2.2 Adding a Quiz Bank**
+    
+    ![UI_add_quiz_bank.png](attachment:6aea5e01-1d07-4fc5-ad54-c0bda042e3a0:UI_add_quiz_bank.png)
+    
+
+- **4.2.3 Import and Export File Management**
+    
+    ![UI_file_manager.png](attachment:4b99f8ab-7139-4784-97fa-73dfb4d89b0c:UI_file_manager.png)
+    
 
 # Use Case
+
+## 5.1 Overview
+
+As the application was conceptualized, the analysis of use cases provided insight into the overarching program flow across various nominal scenarios. By outlining the key interactions between the user and the application, the use case framework helped define how the different modules should integrate and function together.
+
+## 5.2 Exemplary Use Case
+
+- **5.2.1 Importing a QTI File**
+    - **User:** Starts the application.
+    - **System:** Displays the main dashboard.
+    - **User:** Clicks on the "Import" menu option.
+    - **System:** Opens the file selection dialog.
+    - **User:** Selects a QTI file from their file system.
+    - **System:** Creates an import process instance.
+    - **System:** Verifies that a file has been selected and enables the import button.
+    - **User:** Clicks the "Import" button to confirm.
+    - **System:** Parses the file using the QTI Reader.
+    - **System:** Extracts quiz content and stores it in the Core Data Model.
+    - **System:** Updates the UI to reflect the imported quiz data.
+    
+    Alternative Flows:
+    
+    Invalid File Selection 
+    
+    - **User:** Selects an invalid file.
+    - **System:** Displays an error message and prompts the user to select a valid QTI file.
+    
+    Import Cancellation
+    
+    - **User:** Closes the file selection dialog without selecting a file.
+    - **System:** Returns to the main dashboard without importing anything.
+
+***INSERT DIAGRAM HERE***
+
+## 5.3 Limitations and Constraints
+
+- **5.3.1 Functional Limitations**
+    - Limited Question Types - The system supports a set of question types that are defined and used by the Canvas environment, thus the system might not be compatible with more complex types of questions.
+    - Single-User Mode - The system does not have any features that support collaboration between multiple users.
+    - Local Storage - Assessments are stored locally.
+- **5.3.2 Technical Constraints**
+    - Windows Compatibility - The application is designed to run on Windows PCs.
+    - QTI File Support - Currently, the system only supports QTI format for importing and exporting assessment data files.
+- **5.3.3 External Dependencies**
+    - Microsoft Word - The Word Module relies on Microsoft Word for exporting assessments in .docx format.
+    - Canvas Integration - The QTI import/export feature is designed for Canvas LMS and may not be fully compatible with other learning management systems (LMS).
+
+
+# Error Handling and Testing Strategy
+
+## 6.1 Error Handling
+
+Error handling is a critical component of the application, ensuring that unexpected issues do not cause system failures or data corruption. The system employs a structured error management approach to maintain stability, provide meaningful feedback to the user, and facilitate debugging for developers.
+
+- **6.1.1 Logging Mechanism**
+    
+    To track the system’s performance and diagnose issues effectively, the application implements a logging and monitoring system.
+    
+    - Utilizes Log4j (or similar Java logging frameworks) to capture errors, warnings, and system events.
+    - Logs are categorized by severity level (INFO, WARN, ERROR, FATAL) for easy debugging.
+    - Stored in log files that can be accessed for troubleshooting and performance analysis.
+- **6.1.2 Error Report and Debugging**
+    - Users receive friendly error messages when issues occur, preventing system crashes.
+    - Detailed error logs assist developers in identifying and resolving bugs efficiently.
+
+## 6.2 Testing Strategy
+
+The testing strategy ensures that the application functions correctly, efficiently, and reliably across different scenarios. Therefore, we implemented a structured approach to unit testing, integration testing, and user acceptance testing.
+
+- **6.2.1 Unit Testing**
+    - Use JUnit for Java-based unit tests.
+    - Focuses on individual components such as QTI file parsing, Word document generation, and specific UI interactions.
+- **6.2.2 Integration Testing**
+    - Ensure that different modules (Core, UI, QTI, and Word modules) work together properly.
+    - Verify data consistency when importing/exporting assessments.
+- **6.2.3 Function Testing**
+    - Validate essential operations such as creating quizzes, importing QTI files, and exporting Word documents.
+    - Ensure user workflows function as expected.
+- **6.2.4 Performance Testing**
+    - Test system response times, especially when handling large assessment data files.
+    - Identify potential bottlenecks and optimizations.
+- **6.2.5 User Acceptance Testing (UAT)**
+    - Conducted with end users to ensure the interface is intuitive, functional, and meets their requirements.
+    - Collect feedback to improve usability and performance.
+
+
+# Software Framework
+
+## 7.1 Software Tools
+
+This section outlines the tools and technologies used in the development, testing, and deployment of the application. These tools facilitate code implementation, version control, dependency management, and collaboration.
+
+- Programming Language: Java
+- Build Tool: Maven
+- Version Control: GitHub
+- Integrated Development Environment (IDE): NetBeans and Eclipse
+- Testing Framework: JUnit (for unit testing)
+
+## 7.2 Software Environment
+
+The following system environment and dependencies are required for the application to run and function properly:
+
+- Operation System: Windows 10 or later
+- Software Dependencies:
+
+## 7.3 Deployment and Maintenance Strategy
+
+The deployment and maintenance strategy ensures that the application remains stable, up-to-date, and accessible to users, with consistent updates, bug fixes, and performance improvement.
+
+- **7.3.1 CI/CD Pipelines**
+    - Build Automation - GitHub Actions automatically builds the project on each code push, ensuring that new commits do not introduce breaking changes.
+    - Automated Testing - Runs unit and integration tests before merging changes into the main branch. Developers are notified of any failing tests.
+    - Deployment Pipeline - Distributes application updates through installable builds or package managers. Supports rollback mechanisms in case of failed updates.
+    - Ongoing Maintenance - Plan for regular updates to enhance performance and compatibility, ensuring long-term stability and user satisfaction.
