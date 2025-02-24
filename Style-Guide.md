@@ -6,6 +6,37 @@ As more code is added to the project, we need a standardized style to make the c
 
 In general, code should be written in a way that is readable. 
 
+## Naming
+
+When naming variables and functions, names should be clear, readable, and intuitive. When possible, names should be short and lack redundancy. 
+
+When naming functions, be sure to think about how the code that calls the function will look. Many names introduce redundancy that make the code more clunky. Imagine an object called `QuestionList`. There are many names you could use for a function that adds questions to the list:
+```java
+void addQuestion(Question q) {...}
+// This isn't *bad*, 
+// however it's very possible that the instance of QuestionList would be named something like "questions" or "questionList".
+// this would make calls look like `questions.addQuestion()`, or even worse `questionList.addQuestion()`
+
+void add(Question q) {...}
+// This is better,
+// What is being added is implied by both the name of the class, the name of the object, and the type of the function's parameter
+// `questions.add()` is much cleaner
+``` 
+
+Variable names should take into consideration how often the variable is used. Variables that are used often should typically have shorter names. Variable names should *also* avoid redundancy. Imagine a `Node` class.
+
+```java
+Node parentNode; // This is *fine*, but if it's used often it could be a little clunky. The "Node" part of the name is a little redundant, as it's implied both by the type of the variable, and by the class itself, and the context of use  
+Node parent; // This could be better. It's short, it's simple, and it conveys all of the information needed. If any more information is needed, it could be added as documentation instead. 
+
+// I hesitate to say that one is *better* than the other, as it depends.
+// `parentNode` has more information but is longer, while `parent` is shorter but could be less intuitive. 
+// It should be determined on a case by case basis what information can be removed and what should be kept.   
+
+```
+
+When names are unintuitive, or they lack necessary information about the variable or function, the name should either be changed, or it should be **documented**.
+
 ## Bracket Placement
 
 Typically, brackets should follow the [Allman Style](https://en.wikipedia.org/wiki/Indentation_style#Allman_style)
