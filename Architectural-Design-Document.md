@@ -63,12 +63,19 @@ The View manages the user interface, ensuring an intuitive, efficient, and respo
 ## 2.2 Modular Overview
 
 - **2.2.1 Core Module** 
+
 The Core Module serves as the foundation of the application, managing quizzes, question banks, questions, and answers while ensuring data integrity and system-wide operations. It facilitates efficient data handling across all stages of assessment creation, modification, and export, acting as the backbone of the system’s functionality.
+
 - **2.2.2 UI Module** 
+
 The UI Module provides a graphical user interface (GUI) for managing assessments on the Windows platform. It delivers an intuitive, user-friendly experience, enabling users to create, modify, manage, and delete assessments while maintaining seamless integration with the Core module for data updates.
+
 - **2.2.3 QTI Module** 
+
 The QTI Module is responsible for parsing, processing, and managing QTI (Question and Test Interoperability) files, the standard format of online assessments. This module plays a key role in importing and exporting quiz-related data, ensuring seamless integration with external systems like Canvas, while preserving the accuracy and structure of quiz content and metadata.
+
 - **2.2.4 Word Module** 
+
 The Word Module manages the creation, formatting, and export of the created assessments in a Word document format. It enables users to generate structured, printable versions of assessments, ensuring consistent formatting that aligns with user-defined requirements for professional and well-organized test materials.
 
 ![Image](https://github.com/user-attachments/assets/09f3545b-80ac-4153-825b-14b41e245383)
