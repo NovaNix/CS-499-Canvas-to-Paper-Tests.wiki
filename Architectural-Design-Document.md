@@ -142,7 +142,7 @@ The QTI Module is responsible for parsing, processing, importing, and exporting 
     - `QTIImportManager` - This class manages the unzipping of the QTI files and stores the extracted files in a temporary directory.
     - `QTIContents` - A container for the contents extracted from a QTI file
     - `QTIManifestFileParser` - Parses the manifest file.
-    - `QTIManifestFileParser` - Extracts the files paths of the quiz assessment and quiz info from the parsed manifest file.
+    - `QTIManifestFileProcessor` - Extracts the files paths of the quiz assessment and quiz info from the parsed manifest file.
 - **3.4.2 QTI Export Submodule Classes**
     - `QTIWriter` - An object responsible for writing Projects to QTI files.
 
