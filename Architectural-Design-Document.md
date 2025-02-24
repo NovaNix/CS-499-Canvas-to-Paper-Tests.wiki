@@ -88,12 +88,16 @@ The Word Module manages the creation, formatting, and export of the created asse
 ## 2.4 Scalability and Performance
 
 - **2.4.1 Scalability** 
+
     The system is built to scale efficiently, handling increased user demands and growing data volumes through:
+
     - Modular Architecture: The Model-View Architecture (MVA) allows independent development, testing, and scaling of components without affecting the entire system.
     - Efficient Data Management: Optimized handling of quiz data and QTI files ensures fast processing and minimal system overhead, even with large assessments.
     - Potential Database Integration (future scalability): While the system currently manages data in-memory, future iterations may integrate a SQL database for persistent storage, supporting multi-user environments and centralized assessment storage.
 - **2.4.2 Performance**
+
     To ensure efficient system operations, the following performance optimizations are implemented: 
+
     - Optimized QTI Parsing: Utilizes efficient XML processing techniques to quickly parse and extract assessment data while minimizing memory usage.
     - Efficient Word Document Generation: Streamlines formatting and content structuring to ensure fast, properly formatted document exports without unnecessary processing overhead.
     - Resource Management: Implements memory optimization and caching strategies to improve overall system responsiveness.
