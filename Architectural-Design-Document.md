@@ -169,7 +169,7 @@ Below are some of the initial designs of the GUI, providing a visual representat
 
 - **4.2.1 Main Dashboard**
     
-    ![UI_main_dasboard.png](attachment:eb395b19-3692-4d54-b2ea-9c123263eae4:UI_main_dasboard.png)
+    ![Image](https://github.com/user-attachments/assets/a6d02435-626d-40ce-8d11-11462b2d78b7)
     
 
 - **4.2.2 Adding a Quiz Bank**
