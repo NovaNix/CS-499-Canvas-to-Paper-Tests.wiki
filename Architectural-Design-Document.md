@@ -58,6 +58,8 @@ The View manages the user interface, ensuring an intuitive, efficient, and respo
         - When a user imports a QTI file, the View sends it to the Model for parsing and processing.
         - When a user modifies a quiz (e.g., adding or removing questions), the View triggers updates in the Model to reflect changes in the data.
 
+![Image](https://github.com/user-attachments/assets/ead653a6-000f-445e-8b86-a0e2d264adf7)
+
 ## 2.2 Modular Overview
 
 - **2.2.1 Core Module** 
