@@ -69,7 +69,7 @@ The QTI Module is responsible for parsing, processing, and managing QTI (Questio
 - **2.2.4 Word Module** 
 The Word Module manages the creation, formatting, and export of the created assessments in a Word document format. It enables users to generate structured, printable versions of assessments, ensuring consistent formatting that aligns with user-defined requirements for professional and well-organized test materials.
 
-***INSERT DIAGRAM HERE***
+![Image](https://github.com/user-attachments/assets/09f3545b-80ac-4153-825b-14b41e245383)
 
 ## 2.3 Integration and Compatibility
 
